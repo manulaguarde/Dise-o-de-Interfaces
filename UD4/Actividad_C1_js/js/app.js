@@ -26,6 +26,7 @@ let botonTarjeta = document.querySelectorAll("button")
 botonTarjeta.forEach(boton => {
 
     boton.addEventListener("click", (e)=>{
+        //boton.parentElement.classList.add("destacado")
         boton.parentElement.classList.toggle("destacado")
     })
 });

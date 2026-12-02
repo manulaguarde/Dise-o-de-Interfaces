@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios JS - Eventos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    
+    <header id="encabezado">
+        <h1 class="titulo">Probando JavaScript</h1>
+        
+        <button class="btn-hamburguesa">=</button>
+        <nav class="menu">
+            <a href="#">Inicio</a>
+            <a href="#">Tarjetas</a>
+            <a href="#">Preguntas</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="zona-pruebas">
+            <button id="btn-accion">Pulsame (Act. 2)</button>
+            <p id="texto-hover">Pasa el mouse por encima de este texto</p>
+        </section>
+
+        <section class="contenedor-tarjetas">
+            <article class="tarjeta">
+                <span>Aquí va una tarjeta</span>
+                <button class="btn-cambiar">cambia el color del fondo</button>
+            </article>
+            <article class="tarjeta">
+                <span>Aquí va una tarjeta</span>
+                <button class="btn-cambiar">cambia el color del fondo</button>
+            </article>
+            <article class="tarjeta">
+                <span>Aquí va una tarjeta</span>
+                <button class="btn-cambiar">cambia el color del fondo</button>
+            </article>
+            <article class="tarjeta">
+                <span>Aquí va una tarjeta</span>
+                <button class="btn-cambiar">cambia el color del fondo</button>
+            </article>
+        </section>
+
+        <section class="faq">
+            <h2>Preguntas frecuentes</h2>
+            <details>
+                <summary>Como funciona el botón de las tarjetas?</summary>
+                <p>Al hacer clic, alterna la clase destacado para cambiar el color de fondo.</p>
+            </details>
+            <details>
+                <summary>Cuando aparece el menú hamburguesa?</summary>
+                <p>Aparece en pantallas pequeñas (móvil) al reducir el ancho del navegador.</p>
+            </details>
+            <details>
+                <summary>Se puede usar el acordeón con teclado?</summary>
+                <p>Sí, navegando con la tecla Tab y pulsando Enter o Espacio.</p>
+            </details>
+        </section>
+    </main>
+
+    <script src="js/app.js" defer></script>
+</body>
+</html>

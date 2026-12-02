@@ -1,0 +1,124 @@
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 2px solid #000000;
+    margin-bottom: 20px;
+}
+
+.menu a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+}
+
+.btn-hamburguesa {
+    display: none; 
+    width: auto;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.zona-pruebas {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.zona-pruebas button {
+    width: auto;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.tarjeta {
+    width: 200px;
+    height: 200px;
+    background-color: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+}
+
+span {
+    width: 100%;
+}
+
+button {
+    width: 100%;
+}
+
+.destacado {
+    background-color: aquamarine;
+}
+
+.faq {
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+details {
+    border: 2px solid #000000;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #ffffff;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    list-style: none; 
+}
+
+summary::before {
+    content: "+ ";
+}
+
+details[open] summary::before {
+    content: "- ";
+}
+
+summary:hover {
+    color: darkcyan;
+}
+
+
+@media (max-width: 600px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    .btn-hamburguesa {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    .menu.abierto {
+        display: flex;
+    }
+
+    .menu a {
+        margin: 5px 0;
+    }
+}

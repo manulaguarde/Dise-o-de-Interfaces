@@ -1,141 +1,139 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kibble - Nutrición para mascotas</title>
-  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="css/moodboard.css">
+  <link rel="stylesheet" href="css/estructura.css">
+  <link rel="stylesheet" href="css/componentes.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
 
   <div id="pantalla-carga">
-    <img src="recursos/Loading_icon.gif" alt="Icono de carga animado">
+    <img src="recursos/Loading_icon.gif" alt="Icono animado de carga de Kibble">
     <p>Cargando Kibble...</p>
   </div>
-  </div>
+
   <header class="encabezado">
-
-
-    <a href="#" class="logo">
-      <img src="recursos/logo_kibble.png" alt="logo_kibble" class="imagen-logo">
+    <a href="index.html" class="logo">
+      <img src="recursos/logo_kibble.png" alt="Logotipo de huella Kibble" class="imagen-logo">
       Kibble
     </a>
 
-
-
     <nav class="menu-navegacion">
       <ul>
-        <li><a href="#">Inicio</a></li>
-        <li><a href="#">Buscar</a></li>
-        <li><a href="#">Comparar</a></li>
-        <li><a href="#">Sobre Nosotros</a></li>
+        <li><a href="index.html" class="activo">Inicio</a></li>
+        <li><a href="buscar.html">Buscar</a></li>
+        <li><a href="comparar.html">Comparar</a></li>
+        <li><a href="nosotros.html">Sobre Nosotros</a></li>
       </ul>
     </nav>
 
-
-    <a href="#" class="btn-perfil">Mi Perfil</a>
+    <a href="perfil.html" class="btn-perfil">Mi Perfil</a>
   </header>
+
+  <section class="hero-video animar-entrada">
+    <video class="video-fondo" autoplay muted loop playsinline>
+      <source src="recursos/video-gatito-kibble.mp4" type="video/mp4">
+      <source src="recursos/video-gatito-kibble.webm" type="video/webm">
+      Tu navegador no soporta la etiqueta de vídeo HTML5.
+    </video>
+    <div class="hero-overlay">
+      <h2>Bienvenido a Kibble</h2>
+      <p>Cuidamos la alimentación de tu mascota con análisis claros</p>
+    </div>
+  </section>
+
   <main>
-
     <section class="seccion-principal">
-
-
-      <article class="contenido">
+      <article class="contenido animar-entrada retraso-1">
         <h1 class="texto-titulo">Descubre qué come realmente tu mascota</h1>
         <p class="texto-subtitulo">
           Analiza, compara e identifica la calidad de sus alimentos de forma sencilla e intuitiva.
         </p>
 
-
-        <div class="caja-buscador">
-          <input type="text" class="input-buscar" placeholder="Busca por marca, producto...">
-          <button type="button" class="btn-escanear" title="Escanear producto">📷</button>
-          <button type="button" class="btn-buscar">Buscar</button>
-        </div>
+        <form action="buscar.html" method="get" class="caja-buscador">
+          <input type="text" name="q" class="input-buscar" placeholder="Busca por marca, producto...">
+          <a href="buscar.html" class="btn-escanear" title="Escanear producto" aria-label="Escanear producto">📷</a>
+          <button type="submit" class="btn-buscar">Buscar</button>
+        </form>
       </article>
 
-
-      <article class="imagen-principal">
-        <img src="recursos/gato_kibble.png" alt="" class="tarjeta-imagen-principal">
+      <article class="imagen-principal animar-entrada retraso-1">
+        <img
+          src="recursos/gato_kibble.png"
+          srcset="recursos/gato_kibble.png 400w, recursos/gato_kibble.png 800w"
+          sizes="(max-width: 600px) 400px, 800px"
+          alt="Ilustración de un gato naranja con collar rojo, mascota oficial de Kibble"
+          class="tarjeta-imagen-principal">
       </article>
     </section>
 
-    <!--
-    <section class="seccion-ult-productos">
+    <section class="seccion-ult-productos animar-entrada retraso-2">
       <h2 class="titulo-ult-productos">Últimos productos analizados</h2>
 
-    
       <div class="contenedor-tarjetas">
         <article class="tarjeta-producto">
-          <div class="imagen-prod-texto">[ Imagen ]</div>
+          <div class="imagen-prod-texto">Pienso Salmón</div>
           <span class="producto-nota">★ 4.8</span>
-          <h3 class="nombre-prod">Nombre del producto</h3>
-          <span class="categoria-prod">Bueno / Excelente</span>
+          <h3 class="nombre-prod">Nature Salmon Adult</h3>
+          <span class="categoria-prod">Excelente</span>
         </article>
 
         <article class="tarjeta-producto">
-          <div class="imagen-prod-texto">[ Imagen ]</div>
-          <span class="producto-nota">★ 4.8</span>
-          <h3 class="nombre-prod">Nombre del producto</h3>
-          <span class="categoria-prod">Bueno / Excelente</span>
+          <div class="imagen-prod-texto">Lata Pollo</div>
+          <span class="producto-nota">★ 4.6</span>
+          <h3 class="nombre-prod">Pollo Natural sin Cereales</h3>
+          <span class="categoria-prod">Bueno</span>
         </article>
 
         <article class="tarjeta-producto">
-          <div class="imagen-prod-texto">[ Imagen ]</div>
-          <span class="producto-nota">★ 4.8</span>
-          <h3 class="nombre-prod">Nombre del producto</h3>
-          <span class="categoria-prod">Bueno / Excelente</span>
+          <div class="imagen-prod-texto">Snacks Dentales</div>
+          <span class="producto-nota">★ 4.9</span>
+          <h3 class="nombre-prod">Dental Care Menta</h3>
+          <span class="categoria-prod">Excelente</span>
         </article>
 
-        <article class="tarjeta-producto tarjeta-ultima">
-          <div class="imagen-prod-texto">[ Imagen ]</div>
-          <span class="producto-nota">★ 4.8</span>
-          <h3 class="nombre-prod">Nombre del producto</h3>
-          <span class="categoria-prod">Bueno / Excelente</span>
+        <article class="tarjeta-producto">
+          <div class="imagen-prod-texto">Pienso Esterilizado</div>
+          <span class="producto-nota">★ 3.7</span>
+          <h3 class="nombre-prod">Fit Cat Pavo</h3>
+          <span class="categoria-prod categoria-regular">Aceptable</span>
         </article>
       </div>
     </section>
-  </main>-->
+  </main>
 
-
-    <footer class="pie-pagina">
-      <div class="contenedor-footer">
-        <div class="footer-logo">
-          <img src="recursos/logo_kibble.png" alt="logo_kibble" class="imagen-logo">
-          <span class="texto-logo">Kibble</span>
-        </div>
-        <div class="redes-sociales">
-          <a href="#"><i class="bi bi-instagram"></i></a>
-          <a href="#"><i class="bi bi-twitter-x"></i></a>
-          <a href="#"><i class="bi bi-facebook"></i></a>
-        </div>
-        <p class="copy-right">
-          © 2026 Kibble. Todos los derechos reservados. |
-          <a href="#">Contacto</a> |
-          <a href="#">Aviso Legal</a>
-        </p>
-        <p class="avisos">
-          Las imágenes e ilustraciones mostradas en esta web han sido creadas con Inteligencia Artificial.
-        </p>
-        <p class="avisos">Iconos vectoriales usados de la librería Bootstrap Icons (Licencia MIT).</p>
-        <p class="avisos">Icono de carga: <a href="https://commons.wikimedia.org/wiki/File:Loading_icon.gif"
-            target="_blank">Ahm masum</a>,
-          <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank">CC BY-SA 4.0</a>, via Wikimedia
-          Commons.
-        </p>
+  <footer class="pie-pagina">
+    <div class="contenedor-footer">
+      <div class="footer-logo">
+        <img src="recursos/logo_kibble.png" alt="Logo pequeño de Kibble" class="imagen-logo">
+        <span class="texto-logo">Kibble</span>
       </div>
-    </footer>
 
-    <script>
-      // Temporizador de 2 segundos (2000 ms) para ocultar la pantalla de carga
-      setTimeout(function () {
-        document.getElementById("pantalla-carga").style.display = "none";
-      }, 2000);
-    </script>
+      <div class="redes-sociales">
+        <a href="nosotros.html" aria-label="Instagram de Kibble"><i class="bi bi-instagram"></i></a>
+        <a href="nosotros.html" aria-label="X Twitter de Kibble"><i class="bi bi-twitter-x"></i></a>
+        <a href="nosotros.html" aria-label="Facebook de Kibble"><i class="bi bi-facebook"></i></a>
+      </div>
+
+      <p class="copy-right">
+        © 2026 Kibble. Todos los derechos reservados. |
+        <a href="nosotros.html">Contacto</a> |
+        <a href="recursos/atribuciones/atribuciones.pdf" target="_blank">Créditos y Licencias</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    setTimeout(function () {
+      document.getElementById("pantalla-carga").style.display = "none";
+    }, 2000);
+  </script>
 
 </body>
-
 </html>

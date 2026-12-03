@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kibble - Buscar productos</title>
+  <link rel="stylesheet" href="css/moodboard.css">
+  <link rel="stylesheet" href="css/estructura.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body class="pagina-secundaria">
+
+  <header class="encabezado">
+    <a href="index.html" class="logo">
+      <img src="recursos/logo_kibble.png" alt="Logotipo de huella Kibble" class="imagen-logo">
+      Kibble
+    </a>
+
+    <nav class="menu-navegacion">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="buscar.html" class="activo">Buscar</a></li>
+        <li><a href="comparar.html">Comparar</a></li>
+        <li><a href="nosotros.html">Sobre Nosotros</a></li>
+      </ul>
+    </nav>
+
+    <a href="perfil.html" class="btn-perfil">Mi Perfil</a>
+  </header>
+
+  <main class="contenedor-pagina">
+    <section class="caja-blanca">
+      <h1 class="texto-titulo">Buscador de alimentos</h1>
+      <p class="texto-subtitulo">Filtra por marca, especie o escanea el código de barras de su pienso.</p>
+      <div class="caja-buscador">
+        <input type="text" class="input-buscar" placeholder="Ej. Salmón sin cereales, Royal Canin, True Instinct...">
+        <button type="button" class="btn-escanear" title="Escanear código">📷</button>
+        <button type="button" class="btn-buscar">Filtrar</button>
+      </div>
+    </section>
+
+    <section class="seccion-ult-productos">
+      <h2 class="titulo-ult-productos">Resultados disponibles</h2>
+      <div class="contenedor-tarjetas">
+        <article class="tarjeta-producto">
+          <div class="imagen-prod-texto">Pienso Salmón</div>
+          <span class="producto-nota">★ 4.8</span>
+          <h3 class="nombre-prod">Nature Salmon Adult</h3>
+          <span class="categoria-prod">Excelente</span>
+        </article>
+        <article class="tarjeta-producto">
+          <div class="imagen-prod-texto">Lata Pollo</div>
+          <span class="producto-nota">★ 4.6</span>
+          <h3 class="nombre-prod">Pollo Natural</h3>
+          <span class="categoria-prod">Bueno</span>
+        </article>
+        <article class="tarjeta-producto">
+          <div class="imagen-prod-texto">Snacks Dentales</div>
+          <span class="producto-nota">★ 4.9</span>
+          <h3 class="nombre-prod">Dental Care Menta</h3>
+          <span class="categoria-prod">Excelente</span>
+        </article>
+        <article class="tarjeta-producto">
+          <div class="imagen-prod-texto">Pienso Cachorros</div>
+          <span class="producto-nota">★ 4.5</span>
+          <h3 class="nombre-prod">Junior Cordero</h3>
+          <span class="categoria-prod">Bueno</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor-footer">
+      <div class="footer-logo">
+        <img src="recursos/logo_kibble.png" alt="Logo pequeño de Kibble" class="imagen-logo">
+        <span class="texto-logo">Kibble</span>
+      </div>
+      <p class="copy-right">© 2026 Kibble. | <a href="index.html">Volver al Inicio</a> | <a href="recursos/creditos.txt" target="_blank">Créditos</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

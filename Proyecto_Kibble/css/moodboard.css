@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap');
+
+:root {
+  --verde-menta: #06D6A0;
+  --amarillo-calido: #FFD166;
+  --verde-bosque: #1E3F20;
+  --coral-alerta: #EF476F;
+  --blanco: #FFFFFF;
+  --gris-claro: #F3F4F6;
+  --gris-borde: #D1D5DB;
+  --texto-oscuro: #111827;
+  --texto-secundario: #4B5563;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-top: 80px;
+  font-family: 'Quicksand', sans-serif;
+  color: var(--texto-oscuro);
+  background: linear-gradient(220deg, var(--blanco) 0%, var(--amarillo-calido) 100%);
+  background-attachment: fixed;
+}
+
+h1, h2, h3, .logo, .texto-logo {
+  font-family: 'Fredoka', sans-serif;
+}

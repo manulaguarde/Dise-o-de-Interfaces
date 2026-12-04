@@ -35,3 +35,8 @@ Este documento recoge las atribuciones, autores, enlaces de origen y licencias d
 * **Iconos vectoriales de interfaz y redes sociales**
   * **Librería:** [Bootstrap Icons v1.11.3](https://icons.getbootstrap.com/)
   * **Licencia:** [MIT License](https://opensource.org/licenses/MIT)
+
+* **Sello de validación CSS3 (`recursos/sello-w3c.png`)**
+   * **Autor / Entidad:** World Wide Web Consortium (W3C).
+   * **Fuente:** [W3C CSS Validation Service](https://jigsaw.w3.org/css-validator/).
+   * **Licencia:** Uso libre como distintivo oficial de conformidad con los estándares web W3C.

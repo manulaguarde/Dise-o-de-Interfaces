@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios JS - Eventos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    
+    <header id="encabezado">
+        <h1 class="titulo">Probando JavaScript</h1>
+        
+        <button class="btn-hamburguesa">=</button>
+        <nav class="menu">
+            <a href="#">Inicio</a>
+            <a href="#tarjetas">Tarjetas</a>
+            <a href="#preguntas">Preguntas</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="zona-pruebas">
+            <button id="btn-accion">Pulsame (Act. 2)</button>
+            <p id="texto-hover">Pasa el mouse por encima de este texto</p>
+        </section>
+
+       
+        <section class="seccion-interactiva" aria-labelledby="titulo-pestanas">
+            <h2 id="titulo-pestanas">Información y opiniones</h2>
+            <div class="tabs" role="tablist" aria-label="Información del sitio">
+                <button class="tab activa" type="button" data-tab="info" role="tab" aria-selected="true">Información</button>
+                <button class="tab" type="button" data-tab="opiniones" role="tab" aria-selected="false">Opiniones</button>
+            </div>
+            <div id="info" class="panel-tab visible" role="tabpanel">
+                <h3>Información</h3>
+                <p>Esta web sirve para practicar HTML, CSS y JavaScript mediante elementos interactivos.</p>
+            </div>
+            <div id="opiniones" class="panel-tab" role="tabpanel">
+                <h3>Opiniones</h3>
+                <p>¡Una página sencilla para aprender a crear interacciones con JavaScript!</p>
+            </div>
+        </section>
+
+    
+        <section class="seccion-interactiva" aria-labelledby="titulo-carrusel">
+            <h2 id="titulo-carrusel">Galería de productos</h2>
+            <div class="carrusel">
+                <img id="visor" src="img/producto1.svg" alt="Auriculares">
+                <p id="texto-imagen">Auriculares</p>
+                <div class="controles-carrusel">
+                    <button class="btn-anterior" type="button">Anterior</button>
+                    <button class="btn-siguiente" type="button">Siguiente</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="tarjetas" class="contenedor-tarjetas">
+            <article class="tarjeta">
+                <span>Aquí va una tarjeta</span>
+                <button class="btn-cambiar">cambia el color del fondo</button>
+            </article>
+            <article class="tarjeta">
+                <span>Aquí va una tarjeta</span>
+                <button class="btn-cambiar">cambia el color del fondo</button>
+            </article>
+            <article class="tarjeta">
+                <span>Aquí va una tarjeta</span>
+                <button class="btn-cambiar">cambia el color del fondo</button>
+            </article>
+            <article class="tarjeta">
+                <span>Aquí va una tarjeta</span>
+                <button class="btn-cambiar">cambia el color del fondo</button>
+            </article>
+        </section>
+
+        <section class="faq" id="preguntas">
+            <h2>Preguntas frecuentes</h2>
+            <details>
+                <summary>Como funciona el botón de las tarjetas?</summary>
+                <p>Al hacer clic, alterna la clase destacado para cambiar el color de fondo.</p>
+            </details>
+            <details>
+                <summary>Cuando aparece el menú hamburguesa?</summary>
+                <p>Aparece en pantallas pequeñas (móvil) al reducir el ancho del navegador.</p>
+            </details>
+            <details>
+                <summary>Se puede usar el acordeón con teclado?</summary>
+                <p>Sí, navegando con la tecla Tab y pulsando Enter o Espacio.</p>
+            </details>
+        </section>
+    </main>
+
+    <footer>
+        <p>Imágenes generadas con IA - Uso libre</p>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+</body>
+</html>

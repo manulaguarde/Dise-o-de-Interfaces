@@ -1,0 +1,124 @@
+/* TODO: Estilos generales para que la página tenga un aspecto sencillo y ordenado. */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #202020;
+    background: #f7f7f7;
+}
+
+/* TODO: Cabecera y navegación de la web original. */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+    border-bottom: 2px solid #000;
+    margin-bottom: 20px;
+    background: #fff;
+}
+.titulo { margin: 8px 0; font-size: 1.7rem; }
+.menu a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+.menu a:hover { color: darkcyan; }
+.btn-hamburguesa { display: none; width: auto; font-size: 20px; cursor: pointer; }
+button { cursor: pointer; font: inherit; }
+
+/* TODO: Zona de pruebas y botón que ya existían en el ejercicio inicial. */
+.zona-pruebas { text-align: center; margin-bottom: 25px; }
+.zona-pruebas button { width: auto; padding: 8px 15px; }
+
+/* TODO: Estilo común de las nuevas secciones de pestañas y carrusel. */
+.seccion-interactiva {
+    max-width: 760px;
+    margin: 25px auto;
+    padding: 20px;
+    background: #fff;
+    border: 2px solid #222;
+    border-radius: 12px;
+}
+.seccion-interactiva h2 { margin-top: 0; text-align: center; }
+
+/* TODO: Pestañas. La clase activa marca el botón seleccionado y visible muestra su panel. */
+.tabs { display: flex; gap: 8px; justify-content: center; }
+.tab {
+    width: auto;
+    padding: 10px 22px;
+    border: 1px solid #222;
+    border-radius: 8px 8px 0 0;
+    background: #eee;
+}
+.tab.activa { background: aquamarine; font-weight: bold; }
+.panel-tab {
+    display: none;
+    min-height: 105px;
+    padding: 18px;
+    border: 1px solid #222;
+    border-radius: 8px;
+    background: #fbfffd;
+}
+.panel-tab.visible { display: block; }
+.panel-tab h3 { margin-top: 0; }
+
+/* TODO: Carrusel. La imagen se adapta al espacio y los botones quedan debajo. */
+.carrusel { max-width: 480px; margin: 0 auto; text-align: center; }
+#visor {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f3f3f3;
+}
+#texto-imagen { font-weight: bold; margin: 12px 0; }
+.controles-carrusel { display: flex; justify-content: center; gap: 12px; }
+.controles-carrusel button { width: auto; padding: 9px 18px; border: 1px solid #222; border-radius: 7px; background: aquamarine; }
+.controles-carrusel button:hover, .tab:hover { background: #b8f5e5; }
+
+/* TODO: Tarjetas originales con distribución flexible. */
+.contenedor-tarjetas { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+.tarjeta {
+    width: 200px;
+    min-height: 170px;
+    background: #fff;
+    border: 2px solid #000;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    text-align: center;
+    padding: 15px;
+}
+.tarjeta span { width: 100%; }
+.tarjeta button { width: 100%; padding: 8px; }
+.destacado { background-color: aquamarine; }
+
+/* TODO: Preguntas frecuentes originales. */
+.faq { max-width: 600px; margin: 30px auto; }
+.faq h2 { text-align: center; }
+details { border: 2px solid #000; border-radius: 8px; margin-bottom: 10px; padding: 10px; background: #fff; }
+summary { cursor: pointer; font-weight: bold; list-style: none; }
+summary::before { content: "+ "; }
+details[open] summary::before { content: "- "; }
+summary:hover { color: darkcyan; }
+
+/* TODO: En móviles el menú se puede abrir con el botón hamburguesa y las secciones ocupan el ancho disponible. */
+@media (max-width: 600px) {
+    body { padding: 10px; }
+    header { flex-wrap: wrap; }
+    .btn-hamburguesa { display: block; }
+    .menu { display: none; width: 100%; flex-direction: column; margin-top: 10px; }
+    .menu.abierto { display: flex; }
+    .menu a { margin: 7px 0; }
+    .seccion-interactiva { padding: 14px; }
+    #visor { height: 210px; }
+}

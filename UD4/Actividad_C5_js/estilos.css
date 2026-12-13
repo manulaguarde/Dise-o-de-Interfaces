@@ -1,4 +1,4 @@
-/* TODO: Estilos generales para que la página tenga un aspecto sencillo y ordenado. */
+
 * { box-sizing: border-box; }
 body {
     margin: 0;
@@ -8,7 +8,7 @@ body {
     background: #f7f7f7;
 }
 
-/* TODO: Cabecera y navegación de la web original. */
+
 header {
     display: flex;
     justify-content: space-between;
@@ -30,11 +30,11 @@ header {
 .btn-hamburguesa { display: none; width: auto; font-size: 20px; cursor: pointer; }
 button { cursor: pointer; font: inherit; }
 
-/* TODO: Zona de pruebas y botón que ya existían en el ejercicio inicial. */
+
 .zona-pruebas { text-align: center; margin-bottom: 25px; }
 .zona-pruebas button { width: auto; padding: 8px 15px; }
 
-/* TODO: Estilo común de las nuevas secciones de pestañas y carrusel. */
+
 .seccion-interactiva {
     max-width: 760px;
     margin: 25px auto;
@@ -45,7 +45,7 @@ button { cursor: pointer; font: inherit; }
 }
 .seccion-interactiva h2 { margin-top: 0; text-align: center; }
 
-/* TODO: Pestañas. La clase activa marca el botón seleccionado y visible muestra su panel. */
+
 .tabs { display: flex; gap: 8px; justify-content: center; }
 .tab {
     width: auto;
@@ -66,7 +66,7 @@ button { cursor: pointer; font: inherit; }
 .panel-tab.visible { display: block; }
 .panel-tab h3 { margin-top: 0; }
 
-/* TODO: Carrusel. La imagen se adapta al espacio y los botones quedan debajo. */
+
 .carrusel { max-width: 480px; margin: 0 auto; text-align: center; }
 #visor {
     display: block;
@@ -82,7 +82,7 @@ button { cursor: pointer; font: inherit; }
 .controles-carrusel button { width: auto; padding: 9px 18px; border: 1px solid #222; border-radius: 7px; background: aquamarine; }
 .controles-carrusel button:hover, .tab:hover { background: #b8f5e5; }
 
-/* TODO: Tarjetas originales con distribución flexible. */
+
 .contenedor-tarjetas { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
 .tarjeta {
     width: 200px;
@@ -102,7 +102,7 @@ button { cursor: pointer; font: inherit; }
 .tarjeta button { width: 100%; padding: 8px; }
 .destacado { background-color: aquamarine; }
 
-/* TODO: Preguntas frecuentes originales. */
+
 .faq { max-width: 600px; margin: 30px auto; }
 .faq h2 { text-align: center; }
 details { border: 2px solid #000; border-radius: 8px; margin-bottom: 10px; padding: 10px; background: #fff; }
@@ -111,7 +111,7 @@ summary::before { content: "+ "; }
 details[open] summary::before { content: "- "; }
 summary:hover { color: darkcyan; }
 
-/* TODO: En móviles el menú se puede abrir con el botón hamburguesa y las secciones ocupan el ancho disponible. */
+
 @media (max-width: 600px) {
     body { padding: 10px; }
     header { flex-wrap: wrap; }
@@ -121,4 +121,48 @@ summary:hover { color: darkcyan; }
     .menu a { margin: 7px 0; }
     .seccion-interactiva { padding: 14px; }
     #visor { height: 210px; }
+}
+
+
+.contacto {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 2px solid #000000;
+    border-radius: 12px;
+    background-color: #ffffff;
+}
+
+.campo {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.campo input,
+.campo textarea {
+    padding: 8px;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.contacto button {
+    padding: 10px;
+    background-color: aquamarine;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.mensaje-error {
+    color: red;
+    font-size: 14px;
+    margin-top: 4px;
 }

@@ -13,6 +13,8 @@
 
 <body>
 
+  <a href="#contenido-principal" class="saltar-contenido">Saltar al contenido</a>
+
   <div id="pantalla-carga">
     <img src="recursos/Loading_icon.gif" alt="Icono animado de carga de Kibble">
     <p>Cargando Kibble...</p>
@@ -48,7 +50,7 @@
     </div>
   </section>
 
-  <main>
+  <main id="contenido-principal">
     <section class="seccion-principal">
       <article class="contenido animar-entrada retraso-1">
         <h1 class="texto-titulo">Descubre qué come realmente tu mascota</h1>
@@ -57,7 +59,7 @@
         </p>
 
         <form action="buscar.html" method="get" class="caja-buscador">
-          <input type="text" name="q" class="input-buscar" placeholder="Busca por marca, producto...">
+          <input type="text" name="q" class="input-buscar" aria-label="Buscar producto o marca" placeholder="Busca por marca, producto...">
           <a href="buscar.html" class="btn-escanear" title="Escanear producto" aria-label="Escanear producto">📷</a>
           <button type="submit" class="btn-buscar">Buscar</button>
         </form>
